@@ -122,6 +122,8 @@ The prior-spend test raises the cost of existing assets alone. A workload increa
 4. Run `python reporting/refresh.py` from the repository root to rebuild the five reporting extracts. Follow the [monthly control procedure](reporting/OPERATIONS.md).
 5. Open the [Excel business case](phase_5/outputs/fleet-q7/Fleet_investment.xlsx). Its Evidence tab is a snapshot. Refresh it manually if the five assets or source records change. Test Drivers!C7 at 0%, 62.25% and 100%, then restore 0%. Check the Decision, Sensitivity and Checks tabs.
 
-## Project scope and tools
+## Project limitations
 
-The initial exploration used PlotStudio. Codex assisted with synthetic data generation, auditing, Python analysis, Excel modelling, charts, testing and writing. The notebooks document the CLEAN and SCAN steps. All findings describe a simulation and all cost assumptions require validation before operational use.
+- **Synthetic data.** The fleet and its costs are simulated. The results illustrate how to evaluate a decision and cannot establish actual savings.
+- **Vehicle use.** Each country has one depot, so country and depot effects cannot be separated. Without dispatch logs and standby requirements, low utilisation alone cannot establish spare capacity.
+- **Replacement costs.** The three-year comparison assumes both options can provide the same service. The preferred option changes with repair costs. Inspections, supplier quotes and resale bids are needed before committing funds.
