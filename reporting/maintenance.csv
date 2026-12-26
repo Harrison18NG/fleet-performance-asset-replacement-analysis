@@ -1,0 +1,8 @@
+type,system,jobs,eur,hours,share
+Corrective,Cooling,568,903603.960000,12872,0.205383
+Corrective,Electrical,533,876684.800000,12404,0.199265
+Corrective,Transmission,531,863636.180000,12214,0.196299
+Corrective,Brakes,505,812245.050000,11786,0.184618
+Preventive,Tyres,1030,326478.250000,4687,0.074206
+Preventive,Filters,996,311334.510000,4482,0.070764
+Preventive,Inspection,1002,305617.190000,4380,0.069465

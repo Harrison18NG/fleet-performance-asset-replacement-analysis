@@ -1,0 +1,4 @@
+table,raw_rows,retries,distinct_rows,codes_mapped,unresolved_vehicle
+usage,17496,216,17280,55,13
+cost,119549,1475,118074,371,92
+work_order,5229,64,5165,20,5

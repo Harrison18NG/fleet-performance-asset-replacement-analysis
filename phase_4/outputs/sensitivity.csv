@@ -1,0 +1,9 @@
+scenario,top10_overlap,top20_overlap,mean_rank_change,rank_corr
+base,10,20,0.00000000,1.00000000
+reliability,7,17,6.20000000,0.96854135
+financial,9,18,5.18181818,0.97567342
+include_fuel,9,18,5.67272727,0.96153551
+all_jobs,7,17,11.27272727,0.88564344
+fleet_peers,9,15,5.94545455,0.97362667
+omit_market_ratio,7,18,5.81818182,0.97307666
+two_signals,8,17,8.90909091,0.93074409

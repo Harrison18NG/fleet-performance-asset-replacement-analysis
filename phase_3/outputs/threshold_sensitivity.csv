@@ -1,0 +1,5 @@
+scenario,low,high,share,assignments,retained,availability,workload
+Base,0.550000,0.700000,0.600000,36,36,3,162
+Narrow bands,0.450000,0.800000,0.600000,2,2,0,6
+Broad bands,0.600000,0.650000,0.600000,114,36,14,392
+Stricter persistence,0.550000,0.700000,0.700000,22,22,2,120

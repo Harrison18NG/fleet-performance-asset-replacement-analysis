@@ -1,0 +1,750 @@
+source_id,raw_vehicle,vehicle_key,date_key,month_end_key,month,scheduled_h,down_h,active_h,distance,distance_unit,closing_km,table,reason,posting_ref,order_ref,category,cents
+854,,,245,245,2026-01,176,31,85.9,1852,km,207470,usage,unresolved vehicle,,,,
+14119,,,214,214,2025-12,184,0,106.5,2538, KM ,69624,usage,unresolved vehicle,,,,
+16920,,,548,548,2026-11,168,38,94.4,1832,km,75137,usage,unresolved vehicle,,,,
+15727,,,395,395,2026-06,176,0,102.2,2069,km,150636,usage,unresolved vehicle,,,,
+9954,,,548,548,2026-11,168,0,109.4,1860,km,171842,usage,unresolved vehicle,,,,
+8438,,,426,426,2026-07,184,0,114.0,1873.43,mi,159872,usage,unresolved vehicle,,,,
+8957,,,334,334,2026-04,176,9,120.7,2451,km,164242,usage,unresolved vehicle,,,,
+16173,,,273,273,2026-02,160,0,90.2,1794,km,23887,usage,unresolved vehicle,,,,
+15840,,,548,548,2026-11,168,0,103.4,1725,km,73624,usage,unresolved vehicle,,,,
+9995,,,153,153,2025-10,184,5,97.6,2191,km,39545,usage,unresolved vehicle,,,,
+11225,,,334,334,2026-04,176,0,134.1,3094,km,31404,usage,unresolved vehicle,,,,
+14100,,,183,183,2025-11,160,9,90.2,2440,km,34352,usage,unresolved vehicle,,,,
+3421,,,30,30,2025-06,168,0,116.2,2495,km,106256,usage,unresolved vehicle,,,,
+33714,,,333,334,2026-04,,,,,,,cost,unresolved vehicle,P0033714,,Fuel,6522.0
+95584,,,83,92,2025-08,,,,,,,cost,unresolved vehicle,P0095584,,Fuel,6879.0
+35756,,,71,92,2025-08,,,,,,,cost,unresolved vehicle,P0035756,,Fuel,19351.0
+68465,,,111,122,2025-09,,,,,,,cost,unresolved vehicle,P0068465,,Fuel,3864.0
+93679,,,425,426,2026-07,,,,,,,cost,unresolved vehicle,P0093679,,Fuel,8234.0
+116181,,,487,487,2026-09,,,,,,,cost,unresolved vehicle,P0116181,,Insurance,14272.0
+26976,,,61,61,2025-07,,,,,,,cost,unresolved vehicle,P0026976,,Insurance,14170.0
+57569,,,75,92,2025-08,,,,,,,cost,unresolved vehicle,P0057569,,Fuel,23392.0
+94858,,,63,92,2025-08,,,,,,,cost,unresolved vehicle,P0094858,,Fuel,4847.0
+103809,,,117,122,2025-09,,,,,,,cost,unresolved vehicle,P0103809,,Fuel,4433.0
+542,,,248,273,2026-02,,,,,,,cost,unresolved vehicle,P0000542,,Fuel,7769.0
+31050,,,525,548,2026-11,,,,,,,cost,unresolved vehicle,P0031050,,Fuel,7551.0
+78391,,,487,487,2026-09,,,,,,,cost,unresolved vehicle,P0078391,,Insurance,7528.0
+45062,,,457,457,2026-08,,,,,,,cost,unresolved vehicle,P0045062,,Insurance,6968.0
+63392,,,548,548,2026-11,,,,,,,cost,unresolved vehicle,P0063392,,Insurance,8224.0
+34713,,,367,395,2026-06,,,,,,,cost,unresolved vehicle,P0034713,,Fuel,10743.0
+2141,,,357,365,2026-05,,,,,,,cost,unresolved vehicle,P0002141,,Fuel,5747.0
+22077,,,378,395,2026-06,,,,,,,cost,unresolved vehicle,P0022077,,Fuel,11536.0
+33748,,,457,457,2026-08,,,,,,,cost,unresolved vehicle,P0033748,,Credit,-6998.0
+47892,,,358,365,2026-05,,,,,,,cost,unresolved vehicle,P0047892,,Fuel,7983.0
+24111,,,185,214,2025-12,,,,,,,cost,unresolved vehicle,P0024111,,Fuel,3712.0
+23763,,,273,273,2026-02,,,,,,,cost,unresolved vehicle,P0023763,,Insurance,4904.0
+73062,,,116,122,2025-09,,,,,,,cost,unresolved vehicle,P0073062,,Fuel,14637.0
+97378,,,317,334,2026-04,,,,,,,cost,unresolved vehicle,P0097378,,Fuel,7042.0
+84079,,,334,334,2026-04,,,,,,,cost,unresolved vehicle,P0084079,,Fuel,3104.0
+74444,,,217,245,2026-01,,,,,,,cost,unresolved vehicle,P0074444,,Fuel,3554.0
+67891,,,243,245,2026-01,,,,,,,cost,unresolved vehicle,P0067891,,Fuel,4671.0
+90191,,,41,61,2025-07,,,,,,,cost,unresolved vehicle,P0090191,,Fuel,3501.0
+4645,,,429,457,2026-08,,,,,,,cost,unresolved vehicle,P0004645,,Fuel,4525.0
+65329,,,305,334,2026-04,,,,,,,cost,unresolved vehicle,P0065329,,Fuel,9857.0
+19601,,,352,365,2026-05,,,,,,,cost,unresolved vehicle,P0019601,,Fuel,6787.0
+100432,,,244,245,2026-01,,,,,,,cost,unresolved vehicle,P0100432,,Fuel,16888.0
+16949,,,57,61,2025-07,,,,,,,cost,unresolved vehicle,P0016949,,Fuel,9602.0
+18560,,,126,153,2025-10,,,,,,,cost,unresolved vehicle,P0018560,,Fuel,4732.0
+99330,,,245,245,2026-01,,,,,,,cost,unresolved vehicle,P0099330,,Insurance,4768.0
+51805,,,106,122,2025-09,,,,,,,cost,unresolved vehicle,P0051805,,Fuel,6013.0
+5686,,,153,153,2025-10,,,,,,,cost,unresolved vehicle,P0005686,,Credit,-4753.0
+107019,,,490,518,2026-10,,,,,,,cost,unresolved vehicle,P0107019,,Fuel,6430.0
+58605,,,279,304,2026-03,,,,,,,cost,unresolved vehicle,P0058605,W002598,Maintenance,37282.0
+67101,,,527,548,2026-11,,,,,,,cost,unresolved vehicle,P0067101,,Fuel,5254.0
+97884,,,363,365,2026-05,,,,,,,cost,unresolved vehicle,P0097884,,Fuel,7241.0
+111751,,,305,334,2026-04,,,,,,,cost,unresolved vehicle,P0111751,,Fuel,3276.0
+77322,,,45,61,2025-07,,,,,,,cost,unresolved vehicle,P0077322,,Fuel,7317.0
+38435,,,513,518,2026-10,,,,,,,cost,unresolved vehicle,P0038435,,Fuel,6302.0
+3409,,,489,518,2026-10,,,,,,,cost,unresolved vehicle,P0003409,,Fuel,5864.0
+77541,,,506,518,2026-10,,,,,,,cost,unresolved vehicle,P0077541,,Fuel,3795.0
+35730,,,492,518,2026-10,,,,,,,cost,unresolved vehicle,P0035730,,Fuel,13875.0
+103778,,,515,518,2026-10,,,,,,,cost,unresolved vehicle,P0103778,,Fuel,5491.0
+98458,,,122,122,2025-09,,,,,,,cost,unresolved vehicle,P0098458,,Credit,-4541.0
+22123,,,548,548,2026-11,,,,,,,cost,unresolved vehicle,P0022123,,Insurance,7892.0
+70989,,,334,334,2026-04,,,,,,,cost,unresolved vehicle,P0070989,,Insurance,14520.0
+106821,,,206,214,2025-12,,,,,,,cost,unresolved vehicle,P0106821,,Fuel,4797.0
+71967,,,214,214,2025-12,,,,,,,cost,unresolved vehicle,P0071967,,Insurance,12966.0
+94176,,,334,334,2026-04,,,,,,,cost,unresolved vehicle,P0094176,,Insurance,8168.0
+90875,,,396,426,2026-07,,,,,,,cost,unresolved vehicle,P0090875,,Fuel,2890.0
+41198,,,209,214,2025-12,,,,,,,cost,unresolved vehicle,P0041198,,Fuel,13115.0
+71806,,,117,122,2025-09,,,,,,,cost,unresolved vehicle,P0071806,,Fuel,11070.0
+61434,,,54,61,2025-07,,,,,,,cost,unresolved vehicle,P0061434,,Fuel,7623.0
+115707,,,17,30,2025-06,,,,,,,cost,unresolved vehicle,P0115707,,Fuel,16048.0
+76981,,,170,183,2025-11,,,,,,,cost,unresolved vehicle,P0076981,,Fuel,2431.0
+52814,,,328,334,2026-04,,,,,,,cost,unresolved vehicle,P0052814,,Fuel,5167.0
+78528,,,14,30,2025-06,,,,,,,cost,unresolved vehicle,P0078528,,Fuel,6686.0
+80191,,,416,426,2026-07,,,,,,,cost,unresolved vehicle,P0080191,,Fuel,4268.0
+58676,,,52,61,2025-07,,,,,,,cost,unresolved vehicle,P0058676,,Fuel,13984.0
+102342,,,27,30,2025-06,,,,,,,cost,unresolved vehicle,P0102342,,Fuel,10782.0
+19969,,,316,334,2026-04,,,,,,,cost,unresolved vehicle,P0019969,,Fuel,17809.0
+41579,,,268,273,2026-02,,,,,,,cost,unresolved vehicle,P0041579,,Fuel,13216.0
+59748,,,331,334,2026-04,,,,,,,cost,unresolved vehicle,P0059748,,Fuel,6232.0
+70656,,,466,487,2026-09,,,,,,,cost,unresolved vehicle,P0070656,,Fuel,17792.0
+7748,,,153,153,2025-10,,,,,,,cost,unresolved vehicle,P0007748,,Fuel,2231.0
+20529,,,11,30,2025-06,,,,,,,cost,unresolved vehicle,P0020529,,Fuel,5878.0
+22421,,,287,304,2026-03,,,,,,,cost,unresolved vehicle,P0022421,,Fuel,3251.0
+75151,,,62,92,2025-08,,,,,,,cost,unresolved vehicle,P0075151,,Fuel,3209.0
+66481,,,453,457,2026-08,,,,,,,cost,unresolved vehicle,P0066481,,Fuel,8951.0
+66685,,,270,273,2026-02,,,,,,,cost,unresolved vehicle,P0066685,,Fuel,2983.0
+105944,,,245,245,2026-01,,,,,,,cost,unresolved vehicle,P0105944,,Insurance,6832.0
+30434,,,532,548,2026-11,,,,,,,cost,unresolved vehicle,P0030434,,Fuel,17010.0
+32603,,,292,304,2026-03,,,,,,,cost,unresolved vehicle,P0032603,,Fuel,8108.0
+62282,,,485,487,2026-09,,,,,,,cost,unresolved vehicle,P0062282,,Fuel,3335.0
+20498,,,406,426,2026-07,,,,,,,cost,unresolved vehicle,P0020498,,Fuel,13076.0
+1760,,,298,304,2026-03,,,,,,,cost,unresolved vehicle,P0001760,,Fuel,8727.0
+73656,,,30,30,2025-06,,,,,,,cost,unresolved vehicle,P0073656,,Insurance,14441.0
+57916,,,46,61,2025-07,,,,,,,cost,unresolved vehicle,P0057916,,Fuel,11456.0
+71318,,,183,183,2025-11,,,,,,,cost,unresolved vehicle,P0071318,,Insurance,14681.0
+108115,,,59,61,2025-07,,,,,,,cost,unresolved vehicle,P0108115,,Fuel,11385.0
+50330,,,165,183,2025-11,,,,,,,cost,unresolved vehicle,P0050330,,Fuel,7009.0
+92175,,,125,153,2025-10,,,,,,,cost,unresolved vehicle,P0092175,,Fuel,5777.0
+78743,,,448,457,2026-08,,,,,,,cost,unresolved vehicle,P0078743,,Fuel,2178.0
+6145,,,30,30,2025-06,,,,,,,cost,unresolved vehicle,P0006145,,Insurance,8312.0
+75433,,,287,304,2026-03,,,,,,,cost,unresolved vehicle,P0075433,,Fuel,3722.0
+80772,,,252,273,2026-02,,,,,,,cost,unresolved vehicle,P0080772,,Fuel,2084.0
+58451,,,167,183,2025-11,,,,,,,cost,unresolved vehicle,P0058451,,Fuel,12157.0
+96349,784,784,178,183,2025-11,,,,,,,cost,no usage month,P0096349,,Fuel,2382.0
+76777,624,624,306,334,2026-04,,,,,,,cost,no usage month,P0076777,,Fuel,3106.0
+108225,880,880,519,548,2026-11,,,,,,,cost,no usage month,P0108225,,Fuel,2536.0
+76776,624,624,328,334,2026-04,,,,,,,cost,no usage month,P0076776,,Fuel,3792.0
+96467,785,785,205,214,2025-12,,,,,,,cost,no usage month,P0096467,,Fuel,2695.0
+76780,624,624,322,334,2026-04,,,,,,,cost,no usage month,P0076780,,Fuel,5256.0
+5831,48,48,245,245,2026-01,,,,,,,cost,no usage month,P0005831,,Insurance,7418.0
+68361,556,556,143,153,2025-10,,,,,,,cost,no usage month,P0068361,,Fuel,4109.0
+57643,469,469,402,426,2026-07,,,,,,,cost,no usage month,P0057643,,Fuel,14147.0
+96351,784,784,171,183,2025-11,,,,,,,cost,no usage month,P0096351,,Fuel,3141.0
+115580,940,940,546,548,2026-11,,,,,,,cost,no usage month,P0115580,W005055,Maintenance,294675.0
+5828,48,48,239,245,2026-01,,,,,,,cost,no usage month,P0005828,,Fuel,4579.0
+23345,191,191,30,30,2025-06,,,,,,,cost,no usage month,P0023345,,Insurance,5974.0
+110511,899,899,266,273,2026-02,,,,,,,cost,no usage month,P0110511,,Fuel,6438.0
+5830,48,48,231,245,2026-01,,,,,,,cost,no usage month,P0005830,,Fuel,3938.0
+57642,469,469,399,426,2026-07,,,,,,,cost,no usage month,P0057642,,Fuel,12681.0
+76782,624,624,334,334,2026-04,,,,,,,cost,no usage month,P0076782,,Insurance,7214.0
+96348,784,784,169,183,2025-11,,,,,,,cost,no usage month,P0096348,,Fuel,3201.0
+76783,624,624,334,334,2026-04,,,,,,,cost,no usage month,P0076783,,Credit,-3942.0
+115585,940,940,533,548,2026-11,,,,,,,cost,no usage month,P0115585,,Fuel,7594.0
+61234,498,498,309,334,2026-04,,,,,,,cost,no usage month,P0061234,,Fuel,5980.0
+61235,498,498,310,334,2026-04,,,,,,,cost,no usage month,P0061235,,Fuel,5817.0
+61233,498,498,331,334,2026-04,,,,,,,cost,no usage month,P0061233,,Fuel,4185.0
+68078,553,553,542,548,2026-11,,,,,,,cost,no usage month,P0068078,,Fuel,3868.0
+61238,498,498,316,334,2026-04,,,,,,,cost,no usage month,P0061238,,Fuel,5365.0
+57646,469,469,425,426,2026-07,,,,,,,cost,no usage month,P0057646,,Fuel,13841.0
+61240,498,498,334,334,2026-04,,,,,,,cost,no usage month,P0061240,,Insurance,7752.0
+96468,785,785,197,214,2025-12,,,,,,,cost,no usage month,P0096468,,Fuel,4118.0
+68077,553,553,535,548,2026-11,,,,,,,cost,no usage month,P0068077,,Fuel,5435.0
+108219,880,880,544,548,2026-11,,,,,,,cost,no usage month,P0108219,,Fuel,2280.0
+61237,498,498,327,334,2026-04,,,,,,,cost,no usage month,P0061237,,Fuel,5453.0
+68360,556,556,134,153,2025-10,,,,,,,cost,no usage month,P0068360,,Fuel,4038.0
+61232,498,498,311,334,2026-04,,,,,,,cost,no usage month,P0061232,W002728,Maintenance,69747.0
+107476,874,874,382,395,2026-06,,,,,,,cost,no usage month,P0107476,,Fuel,7276.0
+108224,880,880,524,548,2026-11,,,,,,,cost,no usage month,P0108224,,Fuel,3117.0
+5829,48,48,219,245,2026-01,,,,,,,cost,no usage month,P0005829,,Fuel,6649.0
+23340,191,191,26,30,2025-06,,,,,,,cost,no usage month,P0023340,,Fuel,4256.0
+68076,553,553,536,548,2026-11,,,,,,,cost,no usage month,P0068076,,Fuel,3846.0
+115581,940,940,535,548,2026-11,,,,,,,cost,no usage month,P0115581,,Fuel,8991.0
+23342,191,191,29,30,2025-06,,,,,,,cost,no usage month,P0023342,,Fuel,5818.0
+110513,899,899,254,273,2026-02,,,,,,,cost,no usage month,P0110513,,Fuel,8833.0
+5826,48,48,230,245,2026-01,,,,,,,cost,no usage month,P0005826,,Fuel,3708.0
+96469,785,785,190,214,2025-12,,,,,,,cost,no usage month,P0096469,,Fuel,4819.0
+96345,784,784,155,183,2025-11,,,,,,,cost,no usage month,P0096345,W004251,Maintenance,47981.0
+96347,784,784,169,183,2025-11,,,,,,,cost,no usage month,P0096347,,Fuel,2678.0
+57645,469,469,405,426,2026-07,,,,,,,cost,no usage month,P0057645,,Fuel,16486.0
+108226,880,880,548,548,2026-11,,,,,,,cost,no usage month,P0108226,,Insurance,8610.0
+68357,556,556,138,153,2025-10,,,,,,,cost,no usage month,P0068357,,Fuel,3208.0
+76781,624,624,305,334,2026-04,,,,,,,cost,no usage month,P0076781,,Fuel,4547.0
+96346,784,784,176,183,2025-11,,,,,,,cost,no usage month,P0096346,,Fuel,3148.0
+23344,191,191,7,30,2025-06,,,,,,,cost,no usage month,P0023344,,Fuel,5512.0
+5825,48,48,223,245,2026-01,,,,,,,cost,no usage month,P0005825,,Fuel,4246.0
+68079,553,553,536,548,2026-11,,,,,,,cost,no usage month,P0068079,,Fuel,4388.0
+107474,874,874,390,395,2026-06,,,,,,,cost,no usage month,P0107474,,Fuel,7315.0
+23343,191,191,15,30,2025-06,,,,,,,cost,no usage month,P0023343,,Fuel,5360.0
+96350,784,784,173,183,2025-11,,,,,,,cost,no usage month,P0096350,,Fuel,3380.0
+68358,556,556,150,153,2025-10,,,,,,,cost,no usage month,P0068358,,Fuel,3773.0
+76775,624,624,318,334,2026-04,,,,,,,cost,no usage month,P0076775,,Fuel,3613.0
+5823,48,48,222,245,2026-01,,,,,,,cost,no usage month,P0005823,W000239,Maintenance,259878.0
+115582,940,940,527,548,2026-11,,,,,,,cost,no usage month,P0115582,,Fuel,7695.0
+68363,556,556,153,153,2025-10,,,,,,,cost,no usage month,P0068363,,Insurance,4828.0
+110510,899,899,259,273,2026-02,,,,,,,cost,no usage month,P0110510,,Fuel,6701.0
+23341,191,191,6,30,2025-06,,,,,,,cost,no usage month,P0023341,,Fuel,4713.0
+76779,624,624,313,334,2026-04,,,,,,,cost,no usage month,P0076779,,Fuel,3714.0
+108223,880,880,540,548,2026-11,,,,,,,cost,no usage month,P0108223,,Fuel,3712.0
+115584,940,940,537,548,2026-11,,,,,,,cost,no usage month,P0115584,,Fuel,8506.0
+76778,624,624,306,334,2026-04,,,,,,,cost,no usage month,P0076778,,Fuel,5074.0
+57641,469,469,397,426,2026-07,,,,,,,cost,no usage month,P0057641,,Fuel,17206.0
+115586,940,940,548,548,2026-11,,,,,,,cost,no usage month,P0115586,,Insurance,12350.0
+96471,785,785,214,214,2025-12,,,,,,,cost,no usage month,P0096471,,Insurance,5212.0
+108221,880,880,547,548,2026-11,,,,,,,cost,no usage month,P0108221,,Fuel,4319.0
+68359,556,556,142,153,2025-10,,,,,,,cost,no usage month,P0068359,,Fuel,2846.0
+61236,498,498,331,334,2026-04,,,,,,,cost,no usage month,P0061236,,Fuel,3786.0
+115583,940,940,531,548,2026-11,,,,,,,cost,no usage month,P0115583,,Fuel,11106.0
+68075,553,553,530,548,2026-11,,,,,,,cost,no usage month,P0068075,,Fuel,3357.0
+96352,784,784,157,183,2025-11,,,,,,,cost,no usage month,P0096352,,Fuel,2782.0
+107477,874,874,375,395,2026-06,,,,,,,cost,no usage month,P0107477,,Fuel,8046.0
+5827,48,48,234,245,2026-01,,,,,,,cost,no usage month,P0005827,,Fuel,4691.0
+68356,556,556,141,153,2025-10,,,,,,,cost,no usage month,P0068356,W003040,Maintenance,30506.0
+68362,556,556,139,153,2025-10,,,,,,,cost,no usage month,P0068362,,Fuel,4248.0
+107478,874,874,395,395,2026-06,,,,,,,cost,no usage month,P0107478,,Insurance,7359.0
+96353,784,784,183,183,2025-11,,,,,,,cost,no usage month,P0096353,,Insurance,4864.0
+5824,48,48,221,245,2026-01,,,,,,,cost,no usage month,P0005824,,Fuel,5908.0
+108220,880,880,528,548,2026-11,,,,,,,cost,no usage month,P0108220,,Fuel,3450.0
+61239,498,498,323,334,2026-04,,,,,,,cost,no usage month,P0061239,,Fuel,5504.0
+96466,785,785,202,214,2025-12,,,,,,,cost,no usage month,P0096466,,Fuel,3619.0
+110514,899,899,273,273,2026-02,,,,,,,cost,no usage month,P0110514,,Insurance,8045.0
+108222,880,880,527,548,2026-11,,,,,,,cost,no usage month,P0108222,,Fuel,3856.0
+107475,874,874,383,395,2026-06,,,,,,,cost,no usage month,P0107475,,Fuel,6100.0
+110512,899,899,265,273,2026-02,,,,,,,cost,no usage month,P0110512,,Fuel,8281.0
+68080,553,553,548,548,2026-11,,,,,,,cost,no usage month,P0068080,,Insurance,5741.0
+57644,469,469,420,426,2026-07,,,,,,,cost,no usage month,P0057644,,Fuel,18050.0
+96470,785,785,203,214,2025-12,,,,,,,cost,no usage month,P0096470,,Fuel,4561.0
+57647,469,469,426,426,2026-07,,,,,,,cost,no usage month,P0057647,,Insurance,12089.0
+2913,,,38,61,2025-07,,3,,,,,work_order,unresolved vehicle,,W002913,,
+1452,,,474,487,2026-09,,4,,,,,work_order,unresolved vehicle,,W001452,,
+2224,,,167,183,2025-11,,4,,,,,work_order,unresolved vehicle,,W002224,,
+4276,,,21,30,2025-06,,6,,,,,work_order,unresolved vehicle,,W004276,,
+4725,,,73,92,2025-08,,7,,,,,work_order,unresolved vehicle,,W004725,,
+5055,940,940,546,548,2026-11,,38,,,,,work_order,no usage month,,W005055,,
+239,48,48,222,245,2026-01,,31,,,,,work_order,no usage month,,W000239,,
+3040,556,556,141,153,2025-10,,5,,,,,work_order,no usage month,,W003040,,
+4251,784,784,155,183,2025-11,,9,,,,,work_order,no usage month,,W004251,,
+2728,498,498,311,334,2026-04,,9,,,,,work_order,no usage month,,W002728,,
+169,10,10,214,214,2025-12,184,0,7032.0,2453,km,48415,usage,ineligible for utilisation,,,,
+2003,112,112,153,153,2025-10,184,0,5346.0,2397,km,114194,usage,ineligible for utilisation,,,,
+2026,113,113,304,304,2026-03,176,0,7320.0,1955,km,135997,usage,ineligible for utilisation,,,,
+2156,120,120,426,426,2026-07,184,0,7266.0,3378,km,175684,usage,ineligible for utilisation,,,,
+2275,127,127,214,214,2025-12,184,26,6624.0,2239,km,51036,usage,ineligible for utilisation,,,,
+2480,138,138,426,426,2026-07,184,30,4620.0,1709,km,98508,usage,ineligible for utilisation,,,,
+2587,144,144,395,395,2026-06,176,0,4896.0,1602, KM ,41322,usage,ineligible for utilisation,,,,
+2700,150,150,548,548,2026-11,168,0,4314.0,2077,km,95812,usage,ineligible for utilisation,,,,
+2807,156,156,518,518,2026-10,176,0,8448.0,2028.78,mi,71059,usage,ineligible for utilisation,,,,
+2809,157,157,30,30,2025-06,168,0,7566.0,3254,km,145526,usage,ineligible for utilisation,,,,
+2820,157,157,365,365,2026-05,168,5,8922.0,3561, KM ,176897,usage,ineligible for utilisation,,,,
+2907,162,162,273,273,2026-02,160,7,5316.0,1496,km,147573,usage,ineligible for utilisation,,,,
+2927,163,163,334,334,2026-04,176,0,8322.0,3622, KM ,129677,usage,ineligible for utilisation,,,,
+3183,177,177,457,457,2026-08,168,0,8040.0,3204,km,114659,usage,ineligible for utilisation,,,,
+3265,182,182,214,214,2025-12,184,0,7674.0,3580,km,127211,usage,ineligible for utilisation,,,,
+3568,199,199,122,122,2025-09,176,0,7572.0,2035,km,110634,usage,ineligible for utilisation,,,,
+3575,199,199,334,334,2026-04,176,0,7986.0,3246,km,129372,usage,ineligible for utilisation,,,,
+358, V0020 ,20,487,487,2026-09,176,0,6222.0,1716,km,213415,usage,ineligible for utilisation,,,,
+3630,202,202,365,365,2026-05,168,7,6420.0,1986,km,118149,usage,ineligible for utilisation,,,,
+3867,215,215,457,457,2026-08,168,0,8160.0,2314,km,124110,usage,ineligible for utilisation,,,,
+3900,217,217,365,365,2026-05,168,0,5046.0,1529,km,51957,usage,ineligible for utilisation,,,,
+3926,219,219,61,61,2025-07,184,0,6744.0,3054, KM ,75261,usage,ineligible for utilisation,,,,
+3930,219,219,183,183,2025-11,160,4,6732.0,1944,km,84553,usage,ineligible for utilisation,,,,
+3941,219,219,518,518,2026-10,176,0,6456.0,2902,km,110158,usage,ineligible for utilisation,,,,
+3943,220,220,30,30,2025-06,168,0,6192.0,1672,km,162304,usage,ineligible for utilisation,,,,
+3962,221,221,61,61,2025-07,184,5,5088.0,1604,km,66591,usage,ineligible for utilisation,,,,
+4226,235,235,426,426,2026-07,184,0,7698.0,3640,km,213761,usage,ineligible for utilisation,,,,
+4281,238,238,457,457,2026-08,168,0,6474.0,1853,km,155800,usage,ineligible for utilisation,,,,
+4361,243,243,153,153,2025-10,184,0,6960.0,1985,km,140084,usage,ineligible for utilisation,,,,
+4593,256,256,92,92,2025-08,168,3,5712.0,2674,km,52452,usage,ineligible for utilisation,,,,
+4795,267,267,214,214,2025-12,184,0,6174.0,2799,km,148403,usage,ineligible for utilisation,,,,
+4848,270,270,183,183,2025-11,160,0,6012.0,2786,km,129578,usage,ineligible for utilisation,,,,
+5034,280,280,365,365,2026-05,168,0,6402.0,1737,km,124245,usage,ineligible for utilisation,,,,
+5155,287,287,214,214,2025-12,184,0,6510.0,2001,km,48308,usage,ineligible for utilisation,,,,
+5237,291,291,518,518,2026-10,176,0,8832.0,3282,km,83152,usage,ineligible for utilisation,,,,
+5299,295,295,214,214,2025-12,184,16,5886.0,2018,km,81264,usage,ineligible for utilisation,,,,
+5356,298,298,304,304,2026-03,176,28,5184.0,1552,km,133629,usage,ineligible for utilisation,,,,
+5420,302,302,61,61,2025-07,184,0,6960.0,1944,km,116689,usage,ineligible for utilisation,,,,
+5494,306,306,122,122,2025-09,176,3,6546.0,2162,km,97149,usage,ineligible for utilisation,,,,
+5506,306,306,487,487,2026-09,176,0,6288.0,1903,km,123047,usage,ineligible for utilisation,,,,
+5842,325,325,304,304,2026-03,176,0,7860.0,3348,km,49839,usage,ineligible for utilisation,,,,
+5874,327,327,183,183,2025-11,160,3,6540.0,2689,km,24762,usage,ineligible for utilisation,,,,
+6014,335,335,61,61,2025-07,184,0,7770.0,3212,km,161451,usage,ineligible for utilisation,,,,
+597,34,34,92,92,2025-08,168,0,8250.0,3489,km,30311,usage,ineligible for utilisation,,,,
+6306,351,351,183,183,2025-11,160,0,6504.0,2905,km,54248,usage,ineligible for utilisation,,,,
+6565,365,365,395,395,2026-06,176,0,6864.0,1570.21, MI ,177342,usage,ineligible for utilisation,,,,
+6693,372,372,457,457,2026-08,168,0,7338.0,2146,km,129144,usage,ineligible for utilisation,,,,
+6819,379,379,457,457,2026-08,168,2,6762.0,1841.74,mi,126182,usage,ineligible for utilisation,,,,
+6994,389,389,304,304,2026-03,176,0,5610.0,1130.27,mi,204967,usage,ineligible for utilisation,,,,
+7013,390,390,334,334,2026-04,176,4,7806.0,1596.3,mi,107268,usage,ineligible for utilisation,,,,
+7079,394,394,153,153,2025-10,184,0,6282.0,1872.19,mi,90323,usage,ineligible for utilisation,,,,
+7131,397,397,92,92,2025-08,168,0,6000.0,1071.87,mi,108209,usage,ineligible for utilisation,,,,
+69,4,4,457,457,2026-08,168,0,5058.0,2033,km,172816,usage,ineligible for utilisation,,,,
+7554,420,420,365,365,2026-05,168,38,5004.0,1443.45,mi,203339,usage,ineligible for utilisation,,,,
+7862,437,437,426,426,2026-07,184,2,5754.0,1920,km,131881,usage,ineligible for utilisation,,,,
+7893,439,439,273,273,2026-02,160,0,6024.0,1176.88,mi,96327,usage,ineligible for utilisation,,,,
+8072,449,449,245,245,2026-01,176,0,6426.0,1760.97,mi,88911,usage,ineligible for utilisation,,,,
+8156,454,454,61,61,2025-07,184,0,6774.0,1863.49,mi,42351,usage,ineligible for utilisation,,,,
+8287,461,461,214,214,2025-12,184,0,6888.0,3060,km,25134,usage,ineligible for utilisation,,,,
+8477,471,471,518,518,2026-10,176,0,6858.0,2920,km,78554,usage,ineligible for utilisation,,,,
+8673,482,482,457,457,2026-08,168,0,5760.0,2583,km,186687,usage,ineligible for utilisation,,,,
+8959,498,498,395,395,2026-06,176,0,6954.0,2186,km,170292,usage,ineligible for utilisation,,,,
+86,5,5,426,426,2026-07,184,26,5988.0,2739,km,164233,usage,ineligible for utilisation,,,,
+9229,513,513,395,395,2026-06,176,0,7368.0,3150,km,111600,usage,ineligible for utilisation,,,,
+9318,518,518,365,365,2026-05,168,0,7866.0,3404,km,149037,usage,ineligible for utilisation,,,,
+9345,520,520,92,92,2025-08,168,0,6618.0,2570,km,89114,usage,ineligible for utilisation,,,,
+9348,520,520,183,183,2025-11,160,0,8064.0,2839, KM ,97200,usage,ineligible for utilisation,,,,
+9454,526,526,122,122,2025-09,176,6,5142.0,1417,km,105445,usage,ineligible for utilisation,,,,
+9631,536,536,30,30,2025-06,168,0,6558.0,1836,km,116824,usage,ineligible for utilisation,,,,
+9632,536,536,61,61,2025-07,184,0,6966.0,3204,km,120028,usage,ineligible for utilisation,,,,
+955,54,54,30,30,2025-06,168,0,6936.0,2598,km,170534,usage,ineligible for utilisation,,,,
+9720,540,540,548,548,2026-11,168,0,5988.0,1742,km,108644,usage,ineligible for utilisation,,,,
+9895,550,550,395,395,2026-06,176,0,7110.0,1923,km,51164,usage,ineligible for utilisation,,,,
+10025,557,557,518,518,2026-10,176,0,6042.0,1747,km,69520,usage,ineligible for utilisation,,,,
+10142,564,564,245,245,2026-01,176,0,6900.0,2371,km,60380,usage,ineligible for utilisation,,,,
+10181,566,566,334,334,2026-04,176,0,7068.0,2033,km,55081,usage,ineligible for utilisation,,,,
+10202,567,567,426,426,2026-07,184,0,6618.0,1972,km,142769,usage,ineligible for utilisation,,,,
+10565,587,587,518,518,2026-10,176,0,7272.0,3418,km,76911,usage,ineligible for utilisation,,,,
+1093,61,61,395,395,2026-06,176,0,5706.0,1744,km,138590,usage,ineligible for utilisation,,,,
+11175,621,621,457,457,2026-08,168,0,4620.0,1261,km,165699,usage,ineligible for utilisation,,,,
+11263,626,626,395,395,2026-06,176,0,5598.0,2570,km,127732,usage,ineligible for utilisation,,,,
+11433,636,636,92,92,2025-08,168,0,5676.0,1606,km,89188,usage,ineligible for utilisation,,,,
+11499,639,639,457,457,2026-08,168,0,7038.0,2039,km,208641,usage,ineligible for utilisation,,,,
+11591,644,644,518,518,2026-10,176,0,5970.0,2211,km,144560,usage,ineligible for utilisation,,,,
+11853,659,659,273,273,2026-02,160,25,5136.0,1627,km,150007,usage,ineligible for utilisation,,,,
+12176,677,677,245,245,2026-01,176,0,5922.0,2102,km,32291,usage,ineligible for utilisation,,,,
+12298,684,684,122,122,2025-09,176,4,6804.0,2795, KM ,72158,usage,ineligible for utilisation,,,,
+1243,70,70,30,30,2025-06,168,0,5166.0,2053,km,132959,usage,ineligible for utilisation,,,,
+12642,703,703,183,183,2025-11,160,0,7692.0,2551,km,26774,usage,ineligible for utilisation,,,,
+12737,708,708,334,334,2026-04,176,0,8502.0,2325,km,150803,usage,ineligible for utilisation,,,,
+12985,722,722,214,214,2025-12,184,2,5340.0,1927,km,145913,usage,ineligible for utilisation,,,,
+13268,738,738,61,61,2025-07,184,0,9096.0,4012,km,21473,usage,ineligible for utilisation,,,,
+13342,742,742,122,122,2025-09,176,21,5892.0,2286,km,90250,usage,ineligible for utilisation,,,,
+13851,770,770,273,273,2026-02,160,0,8052.0,3357,km,127244,usage,ineligible for utilisation,,,,
+14248,792,792,304,304,2026-03,176,10,4794.0,1435,km,30215,usage,ineligible for utilisation,,,,
+14601,812,812,92,92,2025-08,168,0,6624.0,1797,km,45240,usage,ineligible for utilisation,,,,
+14667,815,815,457,457,2026-08,168,22,3276.0,1074,km,73529,usage,ineligible for utilisation,,,,
+14752,820,820,304,304,2026-03,176,0,7530.0,3342, KM ,41144,usage,ineligible for utilisation,,,,
+14909,829,829,153,153,2025-10,184,0,5934.0,2354,km,24726,usage,ineligible for utilisation,,,,
+14910,829,829,183,183,2025-11,160,0,6276.0,1185.58,mi,26634,usage,ineligible for utilisation,,,,
+14949,831,831,273,273,2026-02,160,0,6714.0,2874, KM ,64233,usage,ineligible for utilisation,,,,
+15027,835,835,457,457,2026-08,168,2,5742.0,2704,km,222522,usage,ineligible for utilisation,,,,
+15044,836,836,426,426,2026-07,184,21,5076.0,2052,km,237807,usage,ineligible for utilisation,,,,
+15200,845,845,245,245,2026-01,176,7,5934.0,1537.89,mi,65979,usage,ineligible for utilisation,,,,
+15437,858,858,334,334,2026-04,176,0,7536.0,2119,km,,usage,ineligible for utilisation,,,,
+15442,858,858,487,487,2026-09,176,0,6960.0,2935,km,198409,usage,ineligible for utilisation,,,,
+15458,859,859,426,426,2026-07,184,0,6858.0,2453,km,79776,usage,ineligible for utilisation,,,,
+15870,882,882,365,365,2026-05,168,22,5484.0,2209,km,80935,usage,ineligible for utilisation,,,,
+16009,890,890,214,214,2025-12,184,4,5448.0,1543,km,154270,usage,ineligible for utilisation,,,,
+16114,896,896,122,122,2025-09,176,25,7722.0,2113,km,136314,usage,ineligible for utilisation,,,,
+16175,899,899,334,334,2026-04,176,0,5604.0,1664,km,27872,usage,ineligible for utilisation,,,,
+16251,903,903,457,457,2026-08,168,6,5052.0,1538,km,95093,usage,ineligible for utilisation,,,,
+1628,91,91,245,245,2026-01,176,0,8112.0,3240,km,178762,usage,ineligible for utilisation,,,,
+16500,917,917,365,365,2026-05,168,0,7710.0,2628, KM ,178337,usage,ineligible for utilisation,,,,
+16541,919,919,518,518,2026-10,176,0,4644.0,989.84,mi,109376,usage,ineligible for utilisation,,,,
+16747,931,931,214,214,2025-12,184,0,6648.0,1959,km,98968,usage,ineligible for utilisation,,,,
+16748,931,931,245,245,2026-01,176,0,6750.0,2182, KM ,101150,usage,ineligible for utilisation,,,,
+16809,934,934,457,457,2026-08,168,6,4134.0,1641,km,79338,usage,ineligible for utilisation,,,,
+16840,936,936,304,304,2026-03,176,0,7050.0,1778.99,mi,161805,usage,ineligible for utilisation,,,,
+16855,937,937,214,214,2025-12,184,0,7854.0,3225,km,85906,usage,ineligible for utilisation,,,,
+16890,939,939,183,183,2025-11,160,0,4518.0,1220,km,162475,usage,ineligible for utilisation,,,,
+16912,940,940,304,304,2026-03,176,0,7776.0,3093,km,56164,usage,ineligible for utilisation,,,,
+17105,951,951,153,153,2025-10,184,0,7068.0,2863,km,77507,usage,ineligible for utilisation,,,,
+17239,958,958,395,395,2026-06,176,0,6330.0,2656,km,125753,usage,ineligible for utilisation,,,,
+1773,99,99,273,273,2026-02,160,0,7296.0,2092,km,59976,usage,ineligible for utilisation,,,,
+2064,115,115,365,365,2026-05,168,0,91.5,,km,195207,usage,distance unavailable,,,,
+2088,116,116,548,548,2026-11,168,15,106.1,,km,52577,usage,distance unavailable,,,,
+2131,119,119,214,214,2025-12,184,7,94.5,, KM ,138490,usage,distance unavailable,,,,
+2155,120,120,395,395,2026-06,176,0,89.7,,km,172306,usage,distance unavailable,,,,
+2204,123,123,245,245,2026-01,176,0,114.5,,km,73380,usage,distance unavailable,,,,
+2534,141,141,426,426,2026-07,184,0,109.7,,km,130882,usage,distance unavailable,,,,
+2799,156,156,273,273,2026-02,160,0,112.7,,km,46342,usage,distance unavailable,,,,
+2908,162,162,304,304,2026-03,176,0,138.6,,km,151274,usage,distance unavailable,,,,
+2974,166,166,122,122,2025-09,176,0,116.1,,km,195893,usage,distance unavailable,,,,
+3042,169,169,548,548,2026-11,168,2,155.8,,km,194477,usage,distance unavailable,,,,
+3072,171,171,365,365,2026-05,168,0,146.6,,km,50549,usage,distance unavailable,,,,
+3098,173,173,61,61,2025-07,184,6,114.2,,km,84048,usage,distance unavailable,,,,
+3123,174,174,273,273,2026-02,160,0,125.6,,km,85491,usage,distance unavailable,,,,
+3348,186,186,548,548,2026-11,168,0,126.6,,km,77559,usage,distance unavailable,,,,
+3379,188,188,395,395,2026-06,176,0,156.4,,km,59777,usage,distance unavailable,,,,
+3442,192,192,122,122,2025-09,176,0,115.7,,km,164890,usage,distance unavailable,,,,
+3483,194,194,273,273,2026-02,160,25,78.7,,km,148294,usage,distance unavailable,,,,
+3563,198,198,518,518,2026-10,176,2,111.6,,km,74238,usage,distance unavailable,,,,
+3570,199,199,183,183,2025-11,160,0,98.5,,km,116023,usage,distance unavailable,,,,
+3595,200,200,395,395,2026-06,176,0,80.5,,km,121871,usage,distance unavailable,,,,
+3662,204,204,245,245,2026-01,176,0,117.9,,km,51372,usage,distance unavailable,,,,
+3705,206,206,457,457,2026-08,168,0,108.5,,mi,131733,usage,distance unavailable,,,,
+3740,208,208,426,426,2026-07,184,0,83.5,, KM ,40794,usage,distance unavailable,,,,
+3795,211,211,457,457,2026-08,168,7,73.6,,km,120953,usage,distance unavailable,,,,
+3869,215,215,518,518,2026-10,176,0,128.2,,km,130150,usage,distance unavailable,,,,
+4132,230,230,304,304,2026-03,176,10,92.3,,km,168492,usage,distance unavailable,,,,
+4427,246,246,518,518,2026-10,176,0,108.3,,km,48667,usage,distance unavailable,,,,
+4439,247,247,334,334,2026-04,176,0,151.4,, KM ,110922,usage,distance unavailable,,,,
+4459,248,248,395,395,2026-06,176,7,138.0,,km,83580,usage,distance unavailable,,,,
+4535,252,252,518,518,2026-10,176,9,135.6,, KM ,154394,usage,distance unavailable,,,,
+4571,254,254,518,518,2026-10,176,32,109.4,,km,150054,usage,distance unavailable,,,,
+454,26,26,122,122,2025-09,176,0,117.6,,km,44657,usage,distance unavailable,,,,
+4733,263,263,518,518,2026-10,176,0,122.7,, KM ,158044,usage,distance unavailable,,,,
+4825,269,269,30,30,2025-06,168,0,119.7,,km,112244,usage,distance unavailable,,,,
+4984,277,277,487,487,2026-09,176,0,115.1,,km,161245,usage,distance unavailable,,,,
+5239,292,292,30,30,2025-06,168,19,123.4,,km,113270,usage,distance unavailable,,,,
+5267,293,293,334,334,2026-04,176,0,89.0,,km,82160,usage,distance unavailable,,,,
+5289,294,294,457,457,2026-08,168,0,103.1,,km,119684,usage,distance unavailable,,,,
+5343,297,297,457,457,2026-08,168,0,108.2,,km,50276,usage,distance unavailable,,,,
+537,30,30,457,457,2026-08,168,0,109.9,,km,166353,usage,distance unavailable,,,,
+5669,315,315,518,518,2026-10,176,0,118.9,,km,164400,usage,distance unavailable,,,,
+5757,320,320,457,457,2026-08,168,0,95.0,, KM ,100983,usage,distance unavailable,,,,
+5765,321,321,153,153,2025-10,184,5,122.5,,km,45596,usage,distance unavailable,,,,
+5777,321,321,518,518,2026-10,176,0,121.6,,km,75369,usage,distance unavailable,,,,
+5863,326,326,395,395,2026-06,176,0,91.7,,km,180870,usage,distance unavailable,,,,
+6063,337,337,457,457,2026-08,168,0,109.9,,km,192619,usage,distance unavailable,,,,
+6301,351,351,30,30,2025-06,168,3,127.4,,km,38279,usage,distance unavailable,,,,
+6425,357,357,518,518,2026-10,176,0,98.0,,km,95247,usage,distance unavailable,,,,
+631,36,36,30,30,2025-06,168,0,105.8,,km,59844,usage,distance unavailable,,,,
+6465,360,360,92,92,2025-08,168,14,93.5,,km,128811,usage,distance unavailable,,,,
+6577,366,366,214,214,2025-12,184,35,76.3,,mi,169435,usage,distance unavailable,,,,
+657,37,37,273,273,2026-02,160,38,84.9,,km,37758,usage,distance unavailable,,,,
+661,37,37,395,395,2026-06,176,0,148.2,,km,48165,usage,distance unavailable,,,,
+6871,382,382,395,395,2026-06,176,0,126.0,,mi,141848,usage,distance unavailable,,,,
+7151,398,398,153,153,2025-10,184,7,109.5,,mi,160821,usage,distance unavailable,,,,
+57,4,4,92,92,2025-08,168,5,79.5,,km,148987,usage,distance unavailable,,,,
+7290,405,405,548,548,2026-11,168,0,92.2,,km,152720,usage,distance unavailable,,,,
+7493,417,417,153,153,2025-10,184,20,115.3,,km,65675,usage,distance unavailable,,,,
+7556,420,420,426,426,2026-07,184,21,117.7,,mi,209487,usage,distance unavailable,,,,
+7688,428,428,61,61,2025-07,184,0,145.6,,mi,90353,usage,distance unavailable,,,,
+7785,433,433,273,273,2026-02,160,0,115.4,,mi,149127,usage,distance unavailable,,,,
+7811,434,434,518,518,2026-10,176,0,106.3,,km,95480,usage,distance unavailable,,,,
+799,45,45,214,214,2025-12,184,5,90.0,,km,57477,usage,distance unavailable,,,,
+8260,459,459,487,487,2026-09,176,0,111.0,,mi,132672,usage,distance unavailable,,,,
+8317,463,463,30,30,2025-06,168,16,87.3,,mi,205824,usage,distance unavailable,,,,
+8349,464,464,457,457,2026-08,168,0,90.7,,mi,158629,usage,distance unavailable,,,,
+8365,465,465,395,395,2026-06,176,5,123.7,,mi,91760,usage,distance unavailable,,,,
+8530,474,474,487,487,2026-09,176,0,94.6,,mi,227823,usage,distance unavailable,,,,
+8718,485,485,183,183,2025-11,160,0,137.7,,km,57758,usage,distance unavailable,,,,
+8789,489,489,153,153,2025-10,184,0,112.8,,km,84385,usage,distance unavailable,,,,
+8902,495,495,304,304,2026-03,176,7,91.9,,km,160464,usage,distance unavailable,,,,
+9094,506,506,122,122,2025-09,176,0,118.0,,km,44559,usage,distance unavailable,,,,
+9143,508,508,518,518,2026-10,176,0,115.3,,km,94189,usage,distance unavailable,,,,
+9227,513,513,334,334,2026-04,176,0,140.7,,km,106562,usage,distance unavailable,,,,
+9377,521,521,518,518,2026-10,176,27,103.5,,km,215006,usage,distance unavailable,,,,
+9426,524,524,365,365,2026-05,168,0,111.5,,km,47738,usage,distance unavailable,,,,
+9499,528,528,395,395,2026-06,176,4,105.6,,km,89459,usage,distance unavailable,,,,
+9589,533,533,395,395,2026-06,176,0,101.5,,km,87884,usage,distance unavailable,,,,
+9602,534,534,245,245,2026-01,176,0,117.2,,km,161118,usage,distance unavailable,,,,
+9731,541,541,334,334,2026-04,176,17,119.8,,km,61284,usage,distance unavailable,,,,
+9769,543,543,395,395,2026-06,176,0,108.5,,km,65983,usage,distance unavailable,,,,
+9828,546,546,548,548,2026-11,168,0,141.3,,km,114556,usage,distance unavailable,,,,
+985,55,55,395,395,2026-06,176,0,122.4,,km,116595,usage,distance unavailable,,,,
+9892,550,550,304,304,2026-03,176,0,101.3,, KM ,44805,usage,distance unavailable,,,,
+10055,559,559,334,334,2026-04,176,0,127.6,,km,126555,usage,distance unavailable,,,,
+10238,569,569,426,426,2026-07,184,0,113.0,,km,118704,usage,distance unavailable,,,,
+10262,571,571,61,61,2025-07,184,0,110.9,,km,91111,usage,distance unavailable,,,,
+10378,577,577,304,304,2026-03,176,0,121.1,,km,52231,usage,distance unavailable,,,,
+10386,577,577,548,548,2026-11,168,0,118.9,,km,73896,usage,distance unavailable,,,,
+1043,58,58,518,518,2026-10,176,7,126.5,,km,130406,usage,distance unavailable,,,,
+10664,593,593,245,245,2026-01,176,0,106.0,, KM ,48226,usage,distance unavailable,,,,
+10777,599,599,395,395,2026-06,176,0,141.8,,km,113062,usage,distance unavailable,,,,
+10788,600,600,183,183,2025-11,160,0,110.0,,km,118850,usage,distance unavailable,,,,
+10904,606,606,426,426,2026-07,184,0,129.2,,km,132813,usage,distance unavailable,,,,
+10938,608,608,365,365,2026-05,168,3,109.6,,km,127964,usage,distance unavailable,,,,
+10993,611,611,395,395,2026-06,176,0,104.4,,km,125196,usage,distance unavailable,,,,
+11031,613,613,457,457,2026-08,168,0,97.0,,km,72730,usage,distance unavailable,,,,
+11080,616,616,304,304,2026-03,176,0,125.3,,km,139100,usage,distance unavailable,,,,
+1109,62,62,334,334,2026-04,176,5,92.5,,km,47591,usage,distance unavailable,,,,
+11148,620,620,183,183,2025-11,160,23,79.6,,km,91967,usage,distance unavailable,,,,
+11160,620,620,548,548,2026-11,168,6,101.4,,km,118025,usage,distance unavailable,,,,
+11269,627,627,30,30,2025-06,168,0,124.9,, KM ,53028,usage,distance unavailable,,,,
+11271,627,627,92,92,2025-08,168,0,100.0,,km,58402,usage,distance unavailable,,,,
+11286,627,627,548,548,2026-11,168,5,126.2,,km,99247,usage,distance unavailable,,,,
+11293,628,628,214,214,2025-12,184,0,100.1,,km,117385,usage,distance unavailable,,,,
+11420,635,635,245,245,2026-01,176,0,122.8,,km,38636,usage,distance unavailable,,,,
+11447,636,636,518,518,2026-10,176,0,106.5,,km,119706,usage,distance unavailable,,,,
+11464,637,637,487,487,2026-09,176,0,118.3,, KM ,60918,usage,distance unavailable,,,,
+11495,639,639,334,334,2026-04,176,0,131.1,, KM ,197434,usage,distance unavailable,,,,
+11507,640,640,153,153,2025-10,184,6,118.8,,mi,45966,usage,distance unavailable,,,,
+11513,640,640,334,334,2026-04,176,0,119.9,,km,59665,usage,distance unavailable,,,,
+11529,641,641,273,273,2026-02,160,5,100.7,,km,145978,usage,distance unavailable,,,,
+11632,647,647,122,122,2025-09,176,0,126.3,,km,66065,usage,distance unavailable,,,,
+11847,659,659,92,92,2025-08,168,0,101.0,,km,136970,usage,distance unavailable,,,,
+1175,66,66,153,153,2025-10,184,0,107.9,,km,39474,usage,distance unavailable,,,,
+1180,66,66,304,304,2026-03,176,0,113.2,,km,48750,usage,distance unavailable,,,,
+11928,663,663,365,365,2026-05,168,0,121.7,,km,114811,usage,distance unavailable,,,,
+11945,664,664,334,334,2026-04,176,6,96.0,,km,39093,usage,distance unavailable,,,,
+1203,67,67,457,457,2026-08,168,0,88.0,,km,80150,usage,distance unavailable,,,,
+12061,671,671,30,30,2025-06,168,0,122.7,,km,96341,usage,distance unavailable,,,,
+12185,677,677,518,518,2026-10,176,0,108.0,,km,52103,usage,distance unavailable,,,,
+12227,680,680,153,153,2025-10,184,0,126.0,,km,119099,usage,distance unavailable,,,,
+12351,687,687,92,92,2025-08,168,0,109.0,,km,155477,usage,distance unavailable,,,,
+12370,688,688,122,122,2025-09,176,0,122.4,,km,139914,usage,distance unavailable,,,,
+12434,691,691,426,426,2026-07,184,2,113.7,,km,174244,usage,distance unavailable,,,,
+12502,695,695,304,304,2026-03,176,32,90.0,,km,180466,usage,distance unavailable,,,,
+12618,701,701,548,548,2026-11,168,2,124.9,,km,210059,usage,distance unavailable,,,,
+12726,707,707,548,548,2026-11,168,2,128.3,, KM ,62627,usage,distance unavailable,,,,
+12847,714,714,395,395,2026-06,176,0,164.0,,km,234633,usage,distance unavailable,,,,
+12848,714,714,426,426,2026-07,184,0,126.0,,km,237520,usage,distance unavailable,,,,
+12901,717,717,395,395,2026-06,176,0,115.7,,km,126339,usage,distance unavailable,,,,
+12996,722,722,548,548,2026-11,168,37,86.5,,km,170710,usage,distance unavailable,,,,
+13034,725,725,61,61,2025-07,184,0,146.5,,km,67922,usage,distance unavailable,,,,
+13086,727,727,548,548,2026-11,168,0,109.9,,km,145661,usage,distance unavailable,,,,
+13137,730,730,457,457,2026-08,168,4,115.2,,km,76137,usage,distance unavailable,,,,
+13166,732,732,245,245,2026-01,176,0,117.2,,km,83297,usage,distance unavailable,,,,
+13190,733,733,426,426,2026-07,184,0,130.5,,km,160224,usage,distance unavailable,,,,
+13283,738,738,518,518,2026-10,176,0,131.0,,mi,65099,usage,distance unavailable,,,,
+13290,739,739,183,183,2025-11,160,0,100.9,,km,32226,usage,distance unavailable,,,,
+1346,75,75,426,426,2026-07,184,0,122.9,,km,164646,usage,distance unavailable,,,,
+13534,752,752,487,487,2026-09,176,2,101.9,,km,149180,usage,distance unavailable,,,,
+13554,753,753,548,548,2026-11,168,34,121.0,,km,106235,usage,distance unavailable,,,,
+13651,759,759,214,214,2025-12,184,0,119.6,,km,23209,usage,distance unavailable,,,,
+13761,765,765,273,273,2026-02,160,23,106.7,,km,180090,usage,distance unavailable,,,,
+13808,768,768,61,61,2025-07,184,0,127.5,, KM ,109759,usage,distance unavailable,,,,
+13937,775,775,153,153,2025-10,184,0,120.3,,km,53342,usage,distance unavailable,,,,
+14306,795,795,426,426,2026-07,184,0,119.6,, KM ,58409,usage,distance unavailable,,,,
+14480,805,805,245,245,2026-01,176,2,146.2,,km,97520,usage,distance unavailable,,,,
+14536,808,808,304,304,2026-03,176,0,111.4,,km,39871,usage,distance unavailable,,,,
+14646,814,814,365,365,2026-05,168,0,118.6,,km,36188,usage,distance unavailable,,,,
+14650,814,814,487,487,2026-09,176,0,132.2,,km,46627,usage,distance unavailable,,,,
+14774,821,821,426,426,2026-07,184,0,117.7,,km,186701,usage,distance unavailable,,,,
+14801,823,823,153,153,2025-10,184,7,114.3,,km,42136,usage,distance unavailable,,,,
+14808,823,823,365,365,2026-05,168,21,78.4,,km,57818,usage,distance unavailable,,,,
+14918,829,829,426,426,2026-07,184,0,113.4,,km,47181,usage,distance unavailable,,,,
+15015,835,835,92,92,2025-08,168,0,80.4,, KM ,193684,usage,distance unavailable,,,,
+15323,852,852,153,153,2025-10,184,0,142.3,,km,57309,usage,distance unavailable,,,,
+15627,869,869,92,92,2025-08,168,26,92.2,,km,104620,usage,distance unavailable,,,,
+1549,87,87,30,30,2025-06,168,0,111.3,, KM ,31311,usage,distance unavailable,,,,
+15698,873,873,61,61,2025-07,184,0,118.4,,km,42581,usage,distance unavailable,,,,
+15735,875,875,92,92,2025-08,168,0,102.3,,km,34027,usage,distance unavailable,,,,
+15746,875,875,426,426,2026-07,184,0,125.8,,km,62553,usage,distance unavailable,,,,
+15885,883,883,273,273,2026-02,160,3,99.8,,km,52006,usage,distance unavailable,,,,
+15910,884,884,487,487,2026-09,176,0,119.5,,km,54786,usage,distance unavailable,,,,
+16037,891,891,518,518,2026-10,176,0,138.0,,km,187593,usage,distance unavailable,,,,
+16130,897,897,61,61,2025-07,184,0,140.6,,km,129032,usage,distance unavailable,,,,
+16268,904,904,426,426,2026-07,184,0,108.1,,km,185840,usage,distance unavailable,,,,
+16455,915,915,92,92,2025-08,168,0,95.2,,km,70460,usage,distance unavailable,,,,
+16545,920,920,92,92,2025-08,168,0,95.9,,km,62435,usage,distance unavailable,,,,
+16671,927,927,92,92,2025-08,168,5,117.6,,km,157956,usage,distance unavailable,,,,
+16682,927,927,426,426,2026-07,184,0,122.0,, KM ,186890,usage,distance unavailable,,,,
+16750,931,931,304,304,2026-03,176,0,116.6,,km,106778,usage,distance unavailable,,,,
+16808,934,934,426,426,2026-07,184,0,116.9,,km,77697,usage,distance unavailable,,,,
+16998,945,945,183,183,2025-11,160,0,130.8,,km,27070,usage,distance unavailable,,,,
+17129,952,952,334,334,2026-04,176,0,117.3,,km,176914,usage,distance unavailable,,,,
+17141,953,953,153,153,2025-10,184,0,110.9,,km,125113,usage,distance unavailable,,,,
+17193,956,956,92,92,2025-08,168,0,106.1,,km,130525,usage,distance unavailable,,,,
+17235,958,958,273,273,2026-02,160,0,112.1,,km,117441,usage,distance unavailable,,,,
+1833,102,102,457,457,2026-08,168,27,89.7,2147,km,-,usage,missing or reversed odometer,,,,
+2016,112,112,548,548,2026-11,168,5,87.5,2279,km,127957,usage,missing or reversed odometer,,,,
+2052,114,114,548,548,2026-11,168,0,91.2,1706,km,66685,usage,missing or reversed odometer,,,,
+2084,116,116,426,426,2026-07,184,0,141.4,3480,km,-,usage,missing or reversed odometer,,,,
+2183,122,122,153,153,2025-10,184,0,106.9,2124,km,-,usage,missing or reversed odometer,,,,
+2210,123,123,426,426,2026-07,184,0,70.4,1201, KM ,70934,usage,missing or reversed odometer,,,,
+2216,124,124,61,61,2025-07,184,38,81.4,1552,km,,usage,missing or reversed odometer,,,,
+2220,124,124,183,183,2025-11,160,0,103.8,2144,km,-,usage,missing or reversed odometer,,,,
+2289,128,128,92,92,2025-08,168,0,105.4,1824,km,,usage,missing or reversed odometer,,,,
+2370,132,132,365,365,2026-05,168,7,70.9,1628, KM ,63943,usage,missing or reversed odometer,,,,
+2374,132,132,487,487,2026-09,176,0,76.0,1863,km,71926,usage,missing or reversed odometer,,,,
+2572,143,143,487,487,2026-09,176,0,87.7,1730,km,N/A,usage,missing or reversed odometer,,,,
+2598,145,145,183,183,2025-11,160,0,96.5,2204,km,147079,usage,missing or reversed odometer,,,,
+2628,146,146,548,548,2026-11,168,21,50.0,1028,km,45192,usage,missing or reversed odometer,,,,
+2795,156,156,153,153,2025-10,184,0,127.0,3089,km,25991,usage,missing or reversed odometer,,,,
+2855,159,159,334,334,2026-04,176,3,127.6,3512,km,,usage,missing or reversed odometer,,,,
+300,17,17,365,365,2026-05,168,26,74.4,2102,km,N/A,usage,missing or reversed odometer,,,,
+3217,179,179,395,395,2026-06,176,0,146.7,3937,km,N/A,usage,missing or reversed odometer,,,,
+322,18,18,487,487,2026-09,176,0,118.3,1965,km,-,usage,missing or reversed odometer,,,,
+3257,181,181,518,518,2026-10,176,0,102.1,2247,km,110097,usage,missing or reversed odometer,,,,
+3390,189,189,183,183,2025-11,160,23,67.4,1913,km,-,usage,missing or reversed odometer,,,,
+3466,193,193,304,304,2026-03,176,0,113.2,2566,km,,usage,missing or reversed odometer,,,,
+3536,197,197,245,245,2026-01,176,0,91.9,1869,km,N/A,usage,missing or reversed odometer,,,,
+3548,198,198,61,61,2025-07,184,0,100.8,2090,km,,usage,missing or reversed odometer,,,,
+3743,208,208,518,518,2026-10,176,0,79.7,2190, KM ,36152,usage,missing or reversed odometer,,,,
+3759,209,209,457,457,2026-08,168,3,115.5,2490,km,53620,usage,missing or reversed odometer,,,,
+3815,212,212,518,518,2026-10,176,2,109.7,2036,km,113441,usage,missing or reversed odometer,,,,
+4054,226,226,122,122,2025-09,176,0,138.6,3732,km,-,usage,missing or reversed odometer,,,,
+4102,228,228,487,487,2026-09,176,0,112.1,3214,km,N/A,usage,missing or reversed odometer,,,,
+4126,230,230,122,122,2025-09,176,0,91.4,2475,km,,usage,missing or reversed odometer,,,,
+4167,232,232,273,273,2026-02,160,0,113.6,2896,km,64207,usage,missing or reversed odometer,,,,
+4234,236,236,122,122,2025-09,176,5,120.0,2760,km,-,usage,missing or reversed odometer,,,,
+4238,236,236,245,245,2026-01,176,0,108.8,2444,km,N/A,usage,missing or reversed odometer,,,,
+4393,245,245,30,30,2025-06,168,0,116.9,2698,km,N/A,usage,missing or reversed odometer,,,,
+4411,246,246,30,30,2025-06,168,0,105.9,1988,km,38,usage,missing or reversed odometer,,,,
+4546,253,253,304,304,2026-03,176,0,123.2,2647,km,80194,usage,missing or reversed odometer,,,,
+4547,253,253,334,334,2026-04,176,0,136.3,3861,km,,usage,missing or reversed odometer,,,,
+4553,253,253,518,518,2026-10,176,0,135.3,3519,km,-,usage,missing or reversed odometer,,,,
+4567,254,254,395,395,2026-06,176,2,140.7,2536,km,N/A,usage,missing or reversed odometer,,,,
+4799,267,267,334,334,2026-04,176,0,91.0,2516, KM ,,usage,missing or reversed odometer,,,,
+4876,271,271,487,487,2026-09,176,4,146.9,3741,km,208259,usage,missing or reversed odometer,,,,
+4909,273,273,395,395,2026-06,176,15,82.1,1525,km,171496,usage,missing or reversed odometer,,,,
+4930,274,274,487,487,2026-09,176,0,116.9,3376,km,58823,usage,missing or reversed odometer,,,,
+4954,276,276,122,122,2025-09,176,0,117.4,2887,km,65223,usage,missing or reversed odometer,,,,
+4996,278,278,304,304,2026-03,176,0,113.2,3020,km,139191,usage,missing or reversed odometer,,,,
+5181,288,288,457,457,2026-08,168,0,58.4,1174,km,N/A,usage,missing or reversed odometer,,,,
+5255,292,292,518,518,2026-10,176,0,140.0,2903,km,,usage,missing or reversed odometer,,,,
+528,30,30,183,183,2025-11,160,20,115.9,2592,km,133153,usage,missing or reversed odometer,,,,
+5453,303,303,518,518,2026-10,176,0,132.7,2542,km,132524,usage,missing or reversed odometer,,,,
+553,31,31,395,395,2026-06,176,5,107.0,2285,km,151223,usage,missing or reversed odometer,,,,
+5636,314,314,61,61,2025-07,184,0,124.9,2797, KM ,,usage,missing or reversed odometer,,,,
+5663,315,315,334,334,2026-04,176,0,115.9,3135,km,N/A,usage,missing or reversed odometer,,,,
+5673,316,316,92,92,2025-08,168,0,114.3,3266,km,84722,usage,missing or reversed odometer,,,,
+5788,322,322,304,304,2026-03,176,0,116.7,3113,km,N/A,usage,missing or reversed odometer,,,,
+5844,325,325,365,365,2026-05,168,2,110.5,1176.88,mi,45335,usage,missing or reversed odometer,,,,
+5894,328,328,245,245,2026-01,176,0,117.1,3158,km,143290,usage,missing or reversed odometer,,,,
+6004,334,334,304,304,2026-03,176,3,114.7,2465,km,,usage,missing or reversed odometer,,,,
+6005,334,334,334,334,2026-04,176,0,125.2,3138, KM ,58094,usage,missing or reversed odometer,,,,
+610,34,34,487,487,2026-09,176,0,125.6,2797,km,N/A,usage,missing or reversed odometer,,,,
+6131,341,341,334,334,2026-04,176,0,88.1,2267,km,,usage,missing or reversed odometer,,,,
+6136,341,341,487,487,2026-09,176,4,96.2,2097,km,56813,usage,missing or reversed odometer,,,,
+6161,343,343,153,153,2025-10,184,0,124.5,2287,km,N/A,usage,missing or reversed odometer,,,,
+6191,344,344,518,518,2026-10,176,0,115.1,2242,km,90459,usage,missing or reversed odometer,,,,
+6210,345,345,548,548,2026-11,168,2,122.8,2029,km,N/A,usage,missing or reversed odometer,,,,
+6636,369,369,365,365,2026-05,168,0,108.7,1393.74, MI ,,usage,missing or reversed odometer,,,,
+655,37,37,214,214,2025-12,184,0,120.2,2376,km,23814,usage,missing or reversed odometer,,,,
+6722,374,374,245,245,2026-01,176,5,109.9,1611.22,mi,135907,usage,missing or reversed odometer,,,,
+6752,376,376,61,61,2025-07,184,0,124.1,1385.04,mi,-,usage,missing or reversed odometer,,,,
+6773,377,377,153,153,2025-10,184,0,153.5,1941.78,mi,-,usage,missing or reversed odometer,,,,
+667,38,38,30,30,2025-06,168,0,52.3,1309,km,,usage,missing or reversed odometer,,,,
+6830,380,380,245,245,2026-01,176,0,131.0,2338.22,mi,131706,usage,missing or reversed odometer,,,,
+6835,380,380,395,395,2026-06,176,18,95.8,1106.66,mi,-,usage,missing or reversed odometer,,,,
+6992,389,389,245,245,2026-01,176,0,110.2,1665.9,mi,N/A,usage,missing or reversed odometer,,,,
+7052,392,392,426,426,2026-07,184,0,119.3,3074,km,N/A,usage,missing or reversed odometer,,,,
+7281,405,405,273,273,2026-02,160,35,59.8,772.36,mi,,usage,missing or reversed odometer,,,,
+7296,406,406,183,183,2025-11,160,4,132.7,2059.85,mi,-,usage,missing or reversed odometer,,,,
+7316,407,407,245,245,2026-01,176,0,116.3,2670, KM ,-,usage,missing or reversed odometer,,,,
+7389,411,411,273,273,2026-02,160,4,114.3,1439.72,mi,N/A,usage,missing or reversed odometer,,,,
+7399,412,412,30,30,2025-06,168,0,130.8,3473,km,,usage,missing or reversed odometer,,,,
+7427,413,413,334,334,2026-04,176,0,80.9,1239.01,mi,N/A,usage,missing or reversed odometer,,,,
+7446,414,414,365,365,2026-05,168,0,115.7,2860,km,N/A,usage,missing or reversed odometer,,,,
+7521,418,418,457,457,2026-08,168,0,118.7,1247.09,mi,N/A,usage,missing or reversed odometer,,,,
+7645,425,425,395,395,2026-06,176,2,105.5,2318,km,131482,usage,missing or reversed odometer,,,,
+7684,427,427,487,487,2026-09,176,0,111.6,1829,km,84283,usage,missing or reversed odometer,,,,
+7697,428,428,334,334,2026-04,176,0,125.7,2300,km,N/A,usage,missing or reversed odometer,,,,
+7714,429,429,304,304,2026-03,176,0,128.0,1741.08,mi,135820,usage,missing or reversed odometer,,,,
+7764,432,432,183,183,2025-11,160,0,107.3,1907,km,138385,usage,missing or reversed odometer,,,,
+7874,438,438,245,245,2026-01,176,0,140.8,2170.45,mi,54524,usage,missing or reversed odometer,,,,
+7958,443,443,61,61,2025-07,184,7,132.2,2724,km,-,usage,missing or reversed odometer,,,,
+8043,447,447,457,457,2026-08,168,0,95.2,1787,km,N/A,usage,missing or reversed odometer,,,,
+802,45,45,304,304,2026-03,176,0,111.0,2016, KM ,54527,usage,missing or reversed odometer,,,,
+8111,451,451,334,334,2026-04,176,0,103.1,1276.3,mi,N/A,usage,missing or reversed odometer,,,,
+8204,456,456,426,426,2026-07,184,0,149.6,1590.09,mi,,usage,missing or reversed odometer,,,,
+8436,469,469,365,365,2026-05,168,0,97.8,1660.93,mi,144378,usage,missing or reversed odometer,,,,
+833,47,47,153,153,2025-10,184,0,87.4,2230,km,,usage,missing or reversed odometer,,,,
+8555,476,476,153,153,2025-10,184,0,117.5,1634.21,mi,,usage,missing or reversed odometer,,,,
+8578,477,477,304,304,2026-03,176,7,115.7,2662,km,-,usage,missing or reversed odometer,,,,
+8584,477,477,487,487,2026-09,176,0,107.4,1968,km,79514,usage,missing or reversed odometer,,,,
+8655,481,481,457,457,2026-08,168,12,91.1,1651,km,46468,usage,missing or reversed odometer,,,,
+8703,484,484,273,273,2026-02,160,5,86.9,958.78,mi,-,usage,missing or reversed odometer,,,,
+8713,485,485,30,30,2025-06,168,0,134.4,3635,km,N/A,usage,missing or reversed odometer,,,,
+8760,487,487,365,365,2026-05,168,0,122.5,1411.76,mi,,usage,missing or reversed odometer,,,,
+8776,488,488,304,304,2026-03,176,0,161.1,4504,km,-,usage,missing or reversed odometer,,,,
+8908,495,495,487,487,2026-09,176,0,99.5,2433,km,N/A,usage,missing or reversed odometer,,,,
+8940,497,497,365,365,2026-05,168,0,93.6,1994,km,,usage,missing or reversed odometer,,,,
+8964,498,498,548,548,2026-11,168,0,119.0,3066, KM ,,usage,missing or reversed odometer,,,,
+9070,504,504,487,487,2026-09,176,0,103.7,2340,km,-,usage,missing or reversed odometer,,,,
+913,51,51,395,395,2026-06,176,0,109.2,2504,km,,usage,missing or reversed odometer,,,,
+9164,510,510,61,61,2025-07,184,0,112.7,2902,km,120296,usage,missing or reversed odometer,,,,
+9253,515,515,30,30,2025-06,168,5,104.3,2155,km,,usage,missing or reversed odometer,,,,
+9304,517,517,487,487,2026-09,176,5,102.7,1890, KM ,-,usage,missing or reversed odometer,,,,
+9379,522,522,30,30,2025-06,168,0,97.5,2292,km,N/A,usage,missing or reversed odometer,,,,
+9387,522,522,273,273,2026-02,160,6,116.2,2456,km,-,usage,missing or reversed odometer,,,,
+9433,525,525,30,30,2025-06,168,0,99.7,2108,km,,usage,missing or reversed odometer,,,,
+9470,527,527,61,61,2025-07,184,35,97.3,2160,km,N/A,usage,missing or reversed odometer,,,,
+9815,546,546,153,153,2025-10,184,0,108.6,1966,km,N/A,usage,missing or reversed odometer,,,,
+9842,547,547,426,426,2026-07,184,0,116.1,2956,km,29094,usage,missing or reversed odometer,,,,
+9911,551,551,334,334,2026-04,176,30,105.9,2293,km,33351,usage,missing or reversed odometer,,,,
+9914,551,551,426,426,2026-07,184,38,94.6,1780,km,,usage,missing or reversed odometer,,,,
+10054,559,559,304,304,2026-03,176,13,116.8,2642,km,,usage,missing or reversed odometer,,,,
+1007,56,56,518,518,2026-10,176,7,117.9,3259,km,113716,usage,missing or reversed odometer,,,,
+10106,562,562,245,245,2026-01,176,0,136.9,3153,km,-,usage,missing or reversed odometer,,,,
+10120,563,563,122,122,2025-09,176,0,145.8,3487,km,-,usage,missing or reversed odometer,,,,
+10200,567,567,365,365,2026-05,168,3,109.5,2005,km,128042,usage,missing or reversed odometer,,,,
+10318,574,574,122,122,2025-09,176,0,118.0,2570,km,-,usage,missing or reversed odometer,,,,
+10394,578,578,245,245,2026-01,176,27,71.7,1303,km,48158,usage,missing or reversed odometer,,,,
+10447,581,581,214,214,2025-12,184,0,119.7,2247,km,200931,usage,missing or reversed odometer,,,,
+10501,584,584,214,214,2025-12,184,0,121.9,2658,km,,usage,missing or reversed odometer,,,,
+10564,587,587,487,487,2026-09,176,5,111.8,2623,km,-,usage,missing or reversed odometer,,,,
+10699,595,595,214,214,2025-12,184,2,93.5,1649,km,,usage,missing or reversed odometer,,,,
+10719,596,596,273,273,2026-02,160,0,108.6,2484,km,,usage,missing or reversed odometer,,,,
+102,6,6,365,365,2026-05,168,5,111.4,2221,km,-,usage,missing or reversed odometer,,,,
+10920,607,607,365,365,2026-05,168,0,100.6,2716,km,,usage,missing or reversed odometer,,,,
+11171,621,621,334,334,2026-04,176,2,99.3,2056,km,148837,usage,missing or reversed odometer,,,,
+11239,625,625,214,214,2025-12,184,0,104.1,2470,km,69866,usage,missing or reversed odometer,,,,
+1118,63,63,61,61,2025-07,184,28,89.4,1698,km,,usage,missing or reversed odometer,,,,
+11413,635,635,30,30,2025-06,168,0,100.4,2102,km,,usage,missing or reversed odometer,,,,
+11537,641,641,518,518,2026-10,176,0,104.9,2313,km,155446,usage,missing or reversed odometer,,,,
+11605,645,645,395,395,2026-06,176,0,144.4,2848,km,,usage,missing or reversed odometer,,,,
+11882,661,661,61,61,2025-07,184,3,127.1,2921,km,N/A,usage,missing or reversed odometer,,,,
+11916,662,662,548,548,2026-11,168,6,106.7,2474,km,129740,usage,missing or reversed odometer,,,,
+12020,668,668,426,426,2026-07,184,6,132.8,2639,km,N/A,usage,missing or reversed odometer,,,,
+12126,674,674,365,365,2026-05,168,5,121.2,2414,km,N/A,usage,missing or reversed odometer,,,,
+12130,674,674,487,487,2026-09,176,0,112.8,2743, KM ,-,usage,missing or reversed odometer,,,,
+12138,675,675,183,183,2025-11,160,6,94.3,2537,km,N/A,usage,missing or reversed odometer,,,,
+12156,676,676,183,183,2025-11,160,0,110.4,2098,km,,usage,missing or reversed odometer,,,,
+12181,677,677,395,395,2026-06,176,2,94.4,2724,km,32334,usage,missing or reversed odometer,,,,
+12190,678,678,122,122,2025-09,176,0,133.8,3114,km,41702,usage,missing or reversed odometer,,,,
+12192,678,678,183,183,2025-11,160,0,91.4,2259,km,47043,usage,missing or reversed odometer,,,,
+12237,680,680,457,457,2026-08,168,0,114.3,2350,km,,usage,missing or reversed odometer,,,,
+12397,689,689,395,395,2026-06,176,6,89.5,2107,km,-,usage,missing or reversed odometer,,,,
+12518,696,696,245,245,2026-01,176,0,118.1,2769,km,-,usage,missing or reversed odometer,,,,
+12560,698,698,426,426,2026-07,184,0,136.7,2219,km,139011,usage,missing or reversed odometer,,,,
+12662,704,704,245,245,2026-01,176,0,108.1,2141,km,,usage,missing or reversed odometer,,,,
+12666,704,704,365,365,2026-05,168,5,96.6,2175,km,N/A,usage,missing or reversed odometer,,,,
+12696,706,706,183,183,2025-11,160,0,96.6,2497,km,,usage,missing or reversed odometer,,,,
+12744,708,708,548,548,2026-11,168,2,115.4,2710,km,158897,usage,missing or reversed odometer,,,,
+12761,709,709,518,518,2026-10,176,10,122.1,3175,km,139414,usage,missing or reversed odometer,,,,
+12790,711,711,304,304,2026-03,176,0,124.2,2814,km,-,usage,missing or reversed odometer,,,,
+1296,72,72,548,548,2026-11,168,5,102.9,2320,km,N/A,usage,missing or reversed odometer,,,,
+12982,722,722,122,122,2025-09,176,11,115.0,2115,km,129765,usage,missing or reversed odometer,,,,
+13059,726,726,273,273,2026-02,160,0,125.8,2740,km,N/A,usage,missing or reversed odometer,,,,
+13068,726,726,548,548,2026-11,168,0,129.3,2071,km,N/A,usage,missing or reversed odometer,,,,
+13088,728,728,61,61,2025-07,184,0,116.7,3276,km,,usage,missing or reversed odometer,,,,
+1302,73,73,183,183,2025-11,160,24,99.2,2795,km,29786,usage,missing or reversed odometer,,,,
+13162,732,732,122,122,2025-09,176,0,86.5,1759,km,62950,usage,missing or reversed odometer,,,,
+13216,735,735,122,122,2025-09,176,0,120.7,2631,km,N/A,usage,missing or reversed odometer,,,,
+13229,735,735,518,518,2026-10,176,0,126.9,1939.92, MI ,-,usage,missing or reversed odometer,,,,
+13253,737,737,153,153,2025-10,184,0,104.7,2652,km,-,usage,missing or reversed odometer,,,,
+1325,74,74,334,334,2026-04,176,3,112.7,1894,km,108533,usage,missing or reversed odometer,,,,
+13315,740,740,395,395,2026-06,176,5,114.3,2113,km,N/A,usage,missing or reversed odometer,,,,
+13343,742,742,153,153,2025-10,184,0,130.7,2222,km,-,usage,missing or reversed odometer,,,,
+13447,748,748,30,30,2025-06,168,29,74.9,1654,km,N/A,usage,missing or reversed odometer,,,,
+13752,764,764,548,548,2026-11,168,0,129.2,2817, KM ,-,usage,missing or reversed odometer,,,,
+13754,765,765,61,61,2025-07,184,0,156.7,3815, KM ,,usage,missing or reversed odometer,,,,
+13805,767,767,518,518,2026-10,176,0,114.1,3136,km,N/A,usage,missing or reversed odometer,,,,
+1375,77,77,214,214,2025-12,184,0,102.7,1770,km,N/A,usage,missing or reversed odometer,,,,
+13853,770,770,334,334,2026-04,176,0,136.5,2719,km,N/A,usage,missing or reversed odometer,,,,
+13903,773,773,214,214,2025-12,184,0,110.3,1897,km,N/A,usage,missing or reversed odometer,,,,
+13920,774,774,183,183,2025-11,160,0,83.7,1371,km,N/A,usage,missing or reversed odometer,,,,
+14048,781,781,245,245,2026-01,176,0,136.8,3407,km,,usage,missing or reversed odometer,,,,
+14056,781,781,487,487,2026-09,176,34,99.8,1993, KM ,62544,usage,missing or reversed odometer,,,,
+14102,784,784,245,245,2026-01,176,0,121.4,2008,km,28317,usage,missing or reversed odometer,,,,
+14125,785,785,395,395,2026-06,176,0,125.5,2585,km,N/A,usage,missing or reversed odometer,,,,
+14308,795,795,487,487,2026-09,176,0,97.5,1814,km,-,usage,missing or reversed odometer,,,,
+135,8,8,273,273,2026-02,160,0,94.6,2471,km,N/A,usage,missing or reversed odometer,,,,
+1440,80,80,548,548,2026-11,168,7,112.7,3112,km,40093,usage,missing or reversed odometer,,,,
+14386,800,800,122,122,2025-09,176,0,94.1,1208.57,mi,89771,usage,missing or reversed odometer,,,,
+14429,802,802,334,334,2026-04,176,0,114.3,2112,km,51117,usage,missing or reversed odometer,,,,
+14490,805,805,548,548,2026-11,168,0,126.1,2816,km,115280,usage,missing or reversed odometer,,,,
+14514,807,807,183,183,2025-11,160,3,87.4,2340,km,,usage,missing or reversed odometer,,,,
+14734,819,819,304,304,2026-03,176,0,138.4,3152,km,N/A,usage,missing or reversed odometer,,,,
+14766,821,821,183,183,2025-11,160,30,91.8,2620,km,159297,usage,missing or reversed odometer,,,,
+14779,822,822,30,30,2025-06,168,0,118.8,3210,km,,usage,missing or reversed odometer,,,,
+14890,828,828,122,122,2025-09,176,25,95.4,1153.26,mi,-,usage,missing or reversed odometer,,,,
+1493,83,83,518,518,2026-10,176,6,127.9,2869,km,101709,usage,missing or reversed odometer,,,,
+14953,831,831,395,395,2026-06,176,0,127.2,2683,km,-,usage,missing or reversed odometer,,,,
+14970,832,832,365,365,2026-05,168,0,110.0,1774, KM ,N/A,usage,missing or reversed odometer,,,,
+15189,844,844,457,457,2026-08,168,0,87.7,1499,km,N/A,usage,missing or reversed odometer,,,,
+15437,858,858,334,334,2026-04,176,0,,2119,km,,usage,missing or reversed odometer,,,,
+15454,859,859,304,304,2026-03,176,4,125.4,3048,km,59466,usage,missing or reversed odometer,,,,
+15562,865,865,304,304,2026-03,176,18,114.9,2556,km,152439,usage,missing or reversed odometer,,,,
+15568,865,865,487,487,2026-09,176,0,125.5,3081,km,,usage,missing or reversed odometer,,,,
+15594,867,867,183,183,2025-11,160,0,89.1,1642,km,,usage,missing or reversed odometer,,,,
+15596,867,867,245,245,2026-01,176,0,107.1,1889,km,-,usage,missing or reversed odometer,,,,
+1555,87,87,214,214,2025-12,184,3,116.4,3124,km,37429,usage,missing or reversed odometer,,,,
+15685,872,872,214,214,2025-12,184,0,122.1,3418, KM ,31862,usage,missing or reversed odometer,,,,
+1567,88,88,30,30,2025-06,168,0,86.3,2279,km,47299,usage,missing or reversed odometer,,,,
+15942,886,886,365,365,2026-05,168,0,116.9,2711,km,27340,usage,missing or reversed odometer,,,,
+15964,887,887,487,487,2026-09,176,7,136.9,2970,km,211669,usage,missing or reversed odometer,,,,
+16119,896,896,273,273,2026-02,160,7,102.3,2720,km,140896,usage,missing or reversed odometer,,,,
+16164,898,898,548,548,2026-11,168,0,85.7,2423,km,-,usage,missing or reversed odometer,,,,
+16170,899,899,183,183,2025-11,160,6,80.5,1638,km,8571,usage,missing or reversed odometer,,,,
+16172,899,899,245,245,2026-01,176,4,82.9,1888,km,12093,usage,missing or reversed odometer,,,,
+147,9,9,92,92,2025-08,168,4,107.0,2158, KM ,-,usage,missing or reversed odometer,,,,
+1615,90,90,395,395,2026-06,176,0,109.3,1968,km,-,usage,missing or reversed odometer,,,,
+16257,904,904,92,92,2025-08,168,0,80.2,1458,km,N/A,usage,missing or reversed odometer,,,,
+16353,909,909,273,273,2026-02,160,0,108.2,2674,km,-,usage,missing or reversed odometer,,,,
+16435,914,914,30,30,2025-06,168,0,120.1,2934,km,97478,usage,missing or reversed odometer,,,,
+16531,919,919,214,214,2025-12,184,0,99.1,2217,km,-,usage,missing or reversed odometer,,,,
+16567,921,921,214,214,2025-12,184,0,113.5,2943, KM ,,usage,missing or reversed odometer,,,,
+16597,923,923,30,30,2025-06,168,0,133.4,3114,km,N/A,usage,missing or reversed odometer,,,,
+16691,928,928,153,153,2025-10,184,30,97.3,1721,km,71224,usage,missing or reversed odometer,,,,
+16715,929,929,334,334,2026-04,176,0,120.7,3307,km,-,usage,missing or reversed odometer,,,,
+16719,929,929,457,457,2026-08,168,7,83.4,2216,km,-,usage,missing or reversed odometer,,,,
+16875,938,938,273,273,2026-02,160,13,88.5,2070,km,,usage,missing or reversed odometer,,,,
+16902,939,939,548,548,2026-11,168,14,85.0,2244,km,-,usage,missing or reversed odometer,,,,
+16949,942,942,334,334,2026-04,176,5,106.2,2183,km,-,usage,missing or reversed odometer,,,,
+17009,945,945,518,518,2026-10,176,0,126.0,3210,km,N/A,usage,missing or reversed odometer,,,,
+1700,95,95,245,245,2026-01,176,0,107.5,2043,km,-,usage,missing or reversed odometer,,,,
+1735,97,97,214,214,2025-12,184,5,122.0,3493,km,N/A,usage,missing or reversed odometer,,,,
+1778,99,99,426,426,2026-07,184,0,153.8,2968,km,-,usage,missing or reversed odometer,,,,
+9578,533,533,61,61,2025-07,184,3,110.8,3104,km,62196,usage,downtime differs from linked jobs,,,,
+15753,876,876,92,92,2025-08,168,7,96.3,2027,km,10438,usage,downtime differs from linked jobs,,,,
+4840,269,269,487,487,2026-09,176,4,113.2,1918.79,mi,150225,usage,downtime differs from linked jobs,,,,
+7296,406,406,183,183,2025-11,160,4,132.7,2059.85,mi,-,usage,downtime differs from linked jobs,,,,
+14167,788,788,30,30,2025-06,168,6,96.1,2282,km,17798,usage,downtime differs from linked jobs,,,,

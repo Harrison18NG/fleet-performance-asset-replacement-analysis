@@ -1,0 +1,13 @@
+team_key,department,responsibility_level
+1,Field Operations,Crew
+2,Field Operations,Depot
+3,Field Operations,Regional
+4,Network Maintenance,Crew
+5,Network Maintenance,Depot
+6,Network Maintenance,Regional
+7,Site Services,Crew
+8,Site Services,Depot
+9,Site Services,Regional
+10,Logistics,Crew
+11,Logistics,Depot
+12,Logistics,Regional
